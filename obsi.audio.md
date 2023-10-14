@@ -11,15 +11,15 @@ Editors for the supported file formats:
 Functions of obsi.audio:
 |function|description|
 |--------------|------------|
-|audio.playNote|Plays a single note of any instrument, with any pitch, after any or none delay|
-|audio.isAvailable|Checks if Obsi can use any of the speakers attached.|
-|audio.refreshChannels|Refreshes the list of speakers (channels).|
-|audio.getChannelCount|Returns the number of speakers (channels) that Obsi can use.|
-|audio.notesPlaying|Returns the number of notes that are queued for playing using audio.playNote|
-|audio.newSound|Creates a new obsi.Audio object that can be used later to play music.|
-|audio.play|Plays an obsi.Audio object with optional looping.|
-|audio.stop|Stops playing the music. If the obsi.Audio is provided, then all of the playing instances are stopped.|
-|audio.pause|Pauses the playing music. If the obsi.Audio is provided, then all of the playing instances are paused.|
-|audio.unpause|Unpauses the paused music. If the obsi.Audio is provided, then all of the paused instances are unpaused.|
-|audio.isID|Checks if the playing music at the specific ID is indeed the obsi.Audio object.|
-|audio.isPaused|Checks if the music at the specific ID is paused or not. Will return false if there is no song at that ID.|
+|obsi.audio.playNote|Plays a single note of any instrument, with any pitch, after any or none delay|
+|obsi.audio.isAvailable|Checks if Obsi can use any of the speakers attached.|
+|obsi.audio.refreshChannels|Refreshes the list of speakers (channels).|
+|obsi.audio.getChannelCount|Returns the number of speakers (channels) that Obsi can use.|
+|obsi.audio.notesPlaying|Returns the number of notes that are queued for playing using audio.playNote|
+|obsi.audio.newSound|Creates a new obsi.Audio object that can be used later to play music.|
+|obsi.audio.play|Plays an obsi.Audio object with optional looping.|
+|obsi.audio.stop|Stops playing the music. If the obsi.Audio is provided, then all of the playing instances are stopped.|
+|obsi.audio.pause|Pauses the playing music. If the obsi.Audio is provided, then all of the playing instances are paused.|
+|obsi.audio.unpause|Unpauses the paused music. If the obsi.Audio is provided, then all of the paused instances are unpaused.|
+|obsi.audio.isID|Checks if the playing music at the specific ID is indeed the obsi.Audio object.|
+|obsi.audio.isPaused|Checks if the music at the specific ID is paused or not. Will return false if there is no song at that ID.|
