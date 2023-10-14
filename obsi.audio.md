@@ -1,5 +1,3 @@
-# obsi.audio
-
 This module is designed for playing noteblock music. Some of the stuff was made specifically for the developer to handle themselves.
 
 Here are some file formats that are supported:
