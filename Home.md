@@ -4,7 +4,7 @@ This wiki is supposed to help a new developers of Obsi to figure out how does th
 
 Here are all of the Obsi modules:
 
-* [obsi.audio](https://github.com/simadude/obsi/wiki/obsi.audio) - an audio module for obsi that includes most of the things you need to manually controlling the audio stuff.
+* [obsi.audio](https://github.com/simadude/obsi/wiki/obsi.audio) - an audio module for obsi that includes most of the things you need to manually control the audio stuff.
 * [obsi.graphics](https://github.com/simadude/obsi/wiki/obsi.graphics) - a 2D graphics module for drawing things on the screen, manipulating the screen offset and changing the palette. 
 * [obsi.keyboard](https://github.com/simadude/obsi/wiki/obsi.keyboard) - keyboard module for checking what keys are down.
 * [obsi.mouse](https://github.com/simadude/obsi/wiki/obsi.mouse) - mouse module for checking when the mouse was last time.
