@@ -18,38 +18,38 @@ Rendering APIs:
 Functions of obsi.graphics:
 |function|description|
 |--------------|------------|
-|obsi.graphics.setPaletteColor|Sets the palette index to an rgb value.|
-|obsi.graphics.offsetOrigin|Offsets the origin from the point it is.|
-|obsi.graphics.setOrigin|Sets the origin to a position specified.|
-|obsi.graphics.resetOrigin|Sets the origin to (1, 1).|
-|obsi.graphics.getOrigin|Returns the x and y position of the origin.|
-|obsi.graphics.getPixelWidth|Returns the width of the canvas.|
-|obsi.graphics.getPixelHeight|Returns the height of the canvas.|
-|obsi.graphics.getWidth|Returns width of the terminal.|
-|obsi.graphics.getHeight|Returns height of the terminal.|
-|obsi.graphics.getSize|Returns width and height of the terminal.|
-|obsi.graphics.getPixelSize|Returns width and height of the canvas.|
-|obsi.graphics.setBackgroundColor|Sets the background color to a color specified (affects text and the canvas).|
-|obsi.graphics.setForegroundColor|Sets the foreground color to a color specified (used primarly in text).|
-|obsi.graphics.point|Puts a single pixel onto the canvas|
-|obsi.graphics.points|Takes an array of tables with the size of two and puts them all onto the canvas.|
-|obsi.graphics.rectangle|Draws a rectangle (either filled or not) on the canvas.|
-|obsi.graphics.line|Draws a line that connects two points on the canvas.|
-|obsi.graphics.newImage|Creates a new obsi.Image object that can be used for drawing on the canvas.|
-|obsi.graphics.newBlankImage|Creates a new obsi.Image object with any width, height and color.|
-|obsi.graphics.newImagesFromTilesheet|Returns an array of obsi.Image objects that represent a tilesheet.|
-|obsi.graphics.draw|Draws an obsi.Image object onto the canvas at certain coordinates and at any scale.|
-|obsi.graphics.write|Writes a text onto the terminal. Beware that it uses terminal coordinates and not pixel coordinates.|
-|obsi.graphics.newPalette|Creates a new obsi.Palette object.|
-|obsi.graphics.setPalette|Sets the current palette of the terminal to obsi.Palette.|
-|obsi.graphics.clearPalette|Clears the entire palette using `shell.run("clear", "palette")`.|
-|obsi.graphics.clear|Clears the whole canvas. Is already used internally so you probably don't need it.|
-|obsi.graphics.setRenderer|Changes the rendering API.|
-|obsi.graphics.getRenderer|Returns the name of the rendering API in use.|
-|obsi.graphics.flushCanvas|Draws the whole canvas onto the screen. Is used internally.|
-|obsi.graphics.flushText|Draws all of the queued text onto the terminal. Is already used internally after obsi.graphics.flushCanvas.|
-|obsi.graphics.flushAll|Just calls obsi.graphics.flushCanvas and obsi.graphics.flushText.|
-|obsi.graphics.show|Flickers the window onto the screen to update it.|
+|[obsi.graphics.setPaletteColor](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicssetPaletteColor)|Sets the palette index to an rgb value.|
+|[obsi.graphics.offsetOrigin](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicsoffsetOrigin)|Offsets the origin from the point it is.|
+|[obsi.graphics.setOrigin](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicssetOrigin)|Sets the origin to a position specified.|
+|[obsi.graphics.resetOrigin](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicsresetOrigin)|Sets the origin to (1, 1).|
+|[obsi.graphics.getOrigin](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicsgetOrigin)|Returns the x and y position of the origin.|
+|[obsi.graphics.getPixelWidth](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicsgetPixelWidth)|Returns the width of the canvas.|
+|[obsi.graphics.getPixelHeight](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicsgetPixelHeight)|Returns the height of the canvas.|
+|[obsi.graphics.getWidth](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicsgetWidth)|Returns width of the terminal.|
+|[obsi.graphics.getHeight](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicsgetHeight)|Returns height of the terminal.|
+|[obsi.graphics.getSize](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicsgetSize)|Returns width and height of the terminal.|
+|[obsi.graphics.getPixelSize](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicsgetPixelSize)|Returns width and height of the canvas.|
+|[obsi.graphics.setBackgroundColor](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicssetBackgroundColor)|Sets the background color to a color specified (affects text and the canvas).|
+|[obsi.graphics.setForegroundColor](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicssetForegroundColor)|Sets the foreground color to a color specified (used primarly in text).|
+|[obsi.graphics.point](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicspoint)|Puts a single pixel onto the canvas|
+|[obsi.graphics.points](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicspoints)|Takes an array of tables with the size of two and puts them all onto the canvas.|
+|[obsi.graphics.rectangle](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicsrectangle)|Draws a rectangle (either filled or not) on the canvas.|
+|[obsi.graphics.line](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicsline)|Draws a line that connects two points on the canvas.|
+|[obsi.graphics.newImage](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicsnewImage)|Creates a new obsi.Image object that can be used for drawing on the canvas.|
+|[obsi.graphics.newBlankImage](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicsnewBlankImage)|Creates a new obsi.Image object with any width, height and color.|
+|[obsi.graphics.newImagesFromTilesheet](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicsnewImagesFromTilesheet)|Returns an array of obsi.Image objects that represent a tilesheet.|
+|[obsi.graphics.draw](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicsdraw)|Draws an obsi.Image object onto the canvas at certain coordinates and at any scale.|
+|[obsi.graphics.write](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicswrite)|Writes a text onto the terminal. Beware that it uses terminal coordinates and not pixel coordinates.|
+|[obsi.graphics.newPalette](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicsnewPalette)|Creates a new obsi.Palette object.|
+|[obsi.graphics.setPalette](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicssetPalette)|Sets the current palette of the terminal to obsi.Palette.|
+|[obsi.graphics.clearPalette](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicsclearPalette)|Clears the entire palette using `shell.run("clear", "palette")`.|
+|[obsi.graphics.clear](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicsclear)|Clears the whole canvas. Is already used internally so you probably don't need it.|
+|[obsi.graphics.setRenderer](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicssetRenderer)|Changes the rendering API.|
+|[obsi.graphics.getRenderer](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicsgetRenderer)|Returns the name of the rendering API in use.|
+|[obsi.graphics.flushCanvas](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicsflushCanvas)|Draws the whole canvas onto the screen. Is used internally.|
+|[obsi.graphics.flushText](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicsflushText)|Draws all of the queued text onto the terminal. Is already used internally after obsi.graphics.flushCanvas.|
+|[obsi.graphics.flushAll](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicsflushAll)|Just calls obsi.graphics.flushCanvas and obsi.graphics.flushText.|
+|[obsi.graphics.show](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicsshow)|Flickers the window onto the screen to update it.|
 
 ## Functions
 ### obsi.graphics.setPaletteColor
