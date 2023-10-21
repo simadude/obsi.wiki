@@ -10,6 +10,11 @@ Editors for the file formats:
 * ORLI - no editor, only a converter to convert NFP into ORLI.
 * PAL - any text editor or [ColSW](https://github.com/simadude/colorswitch).
 
+Rendering APIs:
+* `"pixelbox"` - developed by [9551-Dev](https://github.com/9551-Dev), uses some quantization methods with blit characters to enlarge the resolution by 2 pixels on width and 3 pixels on height.
+* `"hmon"` - uses a normal way to draw the canvas by drawing them with empty characters with custom background.
+* `"parea"` - similar to `"hmon"`, but actually uses some blit characters to make pixels appear like squares instead of 2:3 rectangles.
+
 Functions of obsi.graphics:
 |function|description|
 |--------------|------------|
@@ -37,7 +42,10 @@ Functions of obsi.graphics:
 |obsi.graphics.write|Writes a text onto the terminal. Beware that it uses terminal coordinates and not pixel coordinates.|
 |obsi.graphics.newPalette|Creates a new obsi.Palette object.|
 |obsi.graphics.setPalette|Sets the current palette of the terminal to obsi.Palette.|
+|obsi.graphics.clearPalette|Clears the entire palette using `shell.run("clear", "palette")`.|
 |obsi.graphics.clear|Clears the whole canvas. Is already used internally so you probably don't need it.|
+|obsi.graphics.setRenderer|Changes the rendering API.|
+|obsi.graphics.getRenderer|Returns the name of the rendering API in use.|
 |obsi.graphics.flushCanvas|Draws the whole canvas onto the screen. Is used internally.|
 |obsi.graphics.flushText|Draws all of the queued text onto the terminal. Is already used internally after obsi.graphics.flushCanvas.|
 |obsi.graphics.flushAll|Just calls obsi.graphics.flushCanvas and obsi.graphics.flushText.|
