@@ -50,3 +50,17 @@ Functions of obsi.graphics:
 |obsi.graphics.flushText|Draws all of the queued text onto the terminal. Is already used internally after obsi.graphics.flushCanvas.|
 |obsi.graphics.flushAll|Just calls obsi.graphics.flushCanvas and obsi.graphics.flushText.|
 |obsi.graphics.show|Flickers the window onto the screen to update it.|
+
+## obsi.graphics.setPaletteColor
+Sets the palette index to an rgb value.
+
+Function declaration:
+```lua
+---Sets a specific palette color
+---@param color string|color
+---@param r number value within the range [0-1]
+---@param g number value within the range [0-1]
+---@param b number value within the range [0-1]
+function graphics.setPaletteColor(color, r, g, b)
+end
+```
