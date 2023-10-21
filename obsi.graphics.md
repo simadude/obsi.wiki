@@ -82,17 +82,53 @@ Sets the origin to a position specified.
 
 Declared as:
 ```lua
-obsi.graphics.offsetOrigin(x: number, y: number)
+obsi.graphics.setOrigin(x: number, y: number)
 ```
 
 ### obsi.graphics.resetOrigin
 Sets the origin to (1, 1).
 
-Function declaration:
+Declared as:
 ```lua
----@param x integer
----@param y integer
-function graphics.setOrigin(x, y)
+obsi.graphics.resetOrigin()
 ```
 
 ### obsi.graphics.getOrigin
+Returns the x and y position of the origin.
+
+Declared as:
+```lua
+obsi.graphics.getOrigin() -> number, number
+```
+
+### obsi.graphics.getPixelWidth
+Returns the width of the canvas.
+
+Declared as:
+```lua
+obsi.graphics.getPixelWidth() -> number
+```
+
+### obsi.graphics.getPixelHeight
+Returns the height of the canvas.
+
+Declared as:
+```lua
+obsi.graphics.getPixelHeight() -> number
+```
+
+### obsi.graphics.getWidth
+Returns width of the terminal.
+
+Declared as:
+```lua
+obsi.graphics.getWidth() -> number
+```
+
+### obsi.graphics.getHeight
+Returns height of the terminal.
+
+Declared as:
+```lua
+obsi.graphics.getHeight() -> number
+```
