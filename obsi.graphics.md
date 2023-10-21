@@ -20,7 +20,7 @@ Functions of obsi.graphics:
 |--------------|------------|
 |obsi.graphics.setPaletteColor|Sets the palette index to an rgb value.|
 |obsi.graphics.offsetOrigin|Offsets the origin from the point it is.|
-|obsi.graphics.setOrigin|Sets the origin to a number specified.|
+|obsi.graphics.setOrigin|Sets the origin to a position specified.|
 |obsi.graphics.resetOrigin|Sets the origin to (1, 1).|
 |obsi.graphics.getOrigin|Returns the x and y position of the origin.|
 |obsi.graphics.getPixelWidth|Returns the width of the canvas.|
@@ -54,22 +54,45 @@ Functions of obsi.graphics:
 ## Functions
 ### obsi.graphics.setPaletteColor
 Sets the palette index to an rgb value.
+Uses a color from the global `colors` module, or a hex character.
 
-Function declaration:
+Declared as:
 ```lua
----@param color string|color
----@param r number value within the range [0-1]
----@param g number value within the range [0-1]
----@param b number value within the range [0-1]
-function graphics.setPaletteColor(color, r, g, b)
+obsi.graphics.setPaletteColor(color: string|integer, r: number, g: number, b: number)
 ```
+
+Usage:
+```lua
+obsi.graphics.setPaletteColor(colors.green, 0, 1, 0)
+-- is the same as
+obsi.graphics.setPaletteColor("d", 0, 1, 0)
+```
+
 
 ### obsi.graphics.offsetOrigin
 Offsets the origin from the point it is.
+
+Declared as:
+```lua
+obsi.graphics.offsetOrigin(x: number, y: number)
+```
+
+### obsi.graphics.setOrigin
+Sets the origin to a position specified.
+
+Declared as:
+```lua
+obsi.graphics.offsetOrigin(x: number, y: number)
+```
+
+### obsi.graphics.resetOrigin
+Sets the origin to (1, 1).
 
 Function declaration:
 ```lua
 ---@param x integer
 ---@param y integer
-function graphics.offsetOrigin(x, y)
+function graphics.setOrigin(x, y)
 ```
+
+### obsi.graphics.getOrigin
