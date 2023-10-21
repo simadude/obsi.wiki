@@ -63,6 +63,7 @@ Function declaration:
 ---@param b number value within the range [0-1]
 function graphics.setPaletteColor(color, r, g, b)
 ```
+
 ### obsi.graphics.offsetOrigin
 Offsets the origin from the point it is.
 
