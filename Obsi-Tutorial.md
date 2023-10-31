@@ -5,7 +5,12 @@ This page is for users who are already familiar with Lua programming language. I
 In this short tutorial, we are going to make a simple clicker with some graphics using Obsi, VSCode (you may use any IDE that supports Lua Language Server) and [CraftOS-PC](https://www.craftos-pc.cc/). 
 
 ### Step 1. Download and install Obsi.
-The simplest way to download Obsi at the moment is by [downloading](https://github.com/simadude/obsi/archive/refs/heads/main.zip) the zip file of the whole repo.
+
+#### Obsi Installer.
+Right now, you can install Obsi by using the Obsi Installer. All you have to do is to go over to your working ComputerCraft instance and run `pastebin run WaaN2LzZ`. You will then need to say `y` to download the whole repo, choose the path (or leave empty to choose the default) where you want to install Obsi, and then optionally agree to send the telemetry.
+
+#### Download ZIP archive.
+The other way to install Obsi is by [downloading](https://github.com/simadude/obsi/archive/refs/heads/main.zip) the zip file of the whole repo.
 Just go over to the [main repo](https://github.com/simadude/obsi) and click the green button `<> Code`, then choose `Download ZIP`.
 
 After you downloaded it, you need to go over to the save folder of CraftOS-PC (see https://www.craftos-pc.cc/docs/saves) and extract the folder from the archive into the folder with computer's id.
@@ -29,6 +34,8 @@ You should have a file structure like this:
 | | obsi.lua
 ```
 
+#### Adding Obsi to the `path`
+
 Now, I'd like to recommend to add Obsi to your `path` variable on CraftOS.
 Here is a way how to do it by creating a `startup.lua` file:
 
@@ -36,7 +43,7 @@ startup.lua:
 ```lua
 shell.setPath(shell.path()..":/obsi-main")
 ```
-This code above appends the folder `obsi-main` to the path.
+This code above appends the folder `obsi-main` to the path. If you installed Obsi into some other folder, then make sure to put the correct path there instead!
 
 ### Step 2. Creating project structure.
 Obsi has a project structure that is similar to Love2D. Your project folder should always have `main.lua` file that can be loaded and ran by Obsi.
