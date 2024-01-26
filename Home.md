@@ -10,10 +10,18 @@ Here are all of the Obsi modules:
 * [obsi.mouse](https://github.com/simadude/obsi/wiki/obsi.mouse) - mouse module for checking when the mouse was last time.
 * [obsi.time](https://github.com/simadude/obsi/wiki/obsi.time) - module for checking the time since the game was launched.
 * [obsi.system](https://github.com/simadude/obsi/wiki/obsi.system) - a module for quickly checking what host is running the game.
+* [obsi.state](https://github.com/simadude/obsi/wiki/obsi.state) - a module for managing scenes and the state of the running game.
 
 Some of the user-defined functions, all of them are called by obsi internally:
 
 * `obsi.load` - is called when the game is just launched.
 * `obsi.update` - is called for a fixed time update (it can be ran multiple times before the `obsi.draw`).
 * `obsi.draw` - is called for drawing things onto the screen.
-* `obsi.quit` - called when the game engine recieves a `terminate` event from the `os.pullEventRaw`.
+* `obsi.mousePressed` - called when the user presses a mouse button.
+* `obsi.mouseReleased` - called when the user lifts up a mouse button.
+* `obsi.keyPressed` - called when the user presses a key.
+* `obsi.keyReleased` - called when the user lifts up the key.
+* `obsi.windowFlush` - called every frame before drawing the window on the terminal. Passes `Window` object as as first argument.
+* `obsi.resize` - called when recieved "term_resize" event.
+* `obsi.onEvent` - called on every event the game engine receives, except for the `terminate` event.
+* `obsi.quit` - called when the game engine receives a `terminate` event from the `os.pullEventRaw`.
