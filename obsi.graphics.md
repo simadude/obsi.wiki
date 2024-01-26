@@ -7,7 +7,7 @@ File formats supported by the graphics module:
 
 Editors for the file formats:
 * NFP - any text editor, but is mostly used by the built-in `paint` program in CraftOS.
-* ORLI - no editor, only a converter to convert NFP into ORLI.
+* ORLI - no editor, only a [converter](https://pastebin.com/7YkuQmuh) for converting NFP into ORLI.
 * PAL - any text editor or [ColSW](https://github.com/simadude/colorswitch).
 
 Rendering APIs:
@@ -246,7 +246,7 @@ obsi.graphics.points({{x, y}, {x, y}, {x, y}, ...})
 
 Usage:
 ```lua
-obsi.graphics.points({{5, 5}, {10, 5}, {10, 10}, {5, 10}})
+obsi.graphics.points({{5, 5}, {10, 5}, {10, 10}, {5, 10}}) -- puts 4 points like corners of a square
 ```
 
 ### obsi.graphics.rectangle
