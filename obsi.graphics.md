@@ -18,6 +18,13 @@ Rendering APIs:
 Functions of obsi.graphics:
 |function|description|
 |--------------|------------|
+|[obsi.graphics.draw](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicsdraw)|Draws an obsi.Image/obsi.Canvas object onto the canvas at certain coordinates and at any scale.|
+|[obsi.graphics.newImage](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicsnewImage)|Creates a new obsi.Image object that can be used for drawing on the canvas.|
+|[obsi.graphics.newBlankImage](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicsnewBlankImage)|Creates a new obsi.Image object with any width, height and color.|
+|[obsi.graphics.newImagesFromTilesheet](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicsnewImagesFromTilesheet)|Returns an array of obsi.Image objects that represent a tilesheet.|
+|[obsi.graphics.newCanvas](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicsnewCanvas)|Creates a new obsi.Canvas object.|
+|[obsi.graphics.pixelToTermCoordinates](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicspixelToTermCoordinates)|Converts pixel coordinates from canvas to char coordinates.|
+|[obsi.graphics.termToPixelCoordinates](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicstermToPixelCoordinates)|Converts char coordinates from terminal to pixel coordinates.|
 |[obsi.graphics.setPaletteColor](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicssetPaletteColor)|Sets the palette index to an rgb value.|
 |[obsi.graphics.offsetOrigin](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicsoffsetOrigin)|Offsets the origin from the point it is.|
 |[obsi.graphics.setOrigin](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicssetOrigin)|Sets the origin to a position specified.|
@@ -35,10 +42,6 @@ Functions of obsi.graphics:
 |[obsi.graphics.points](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicspoints)|Takes an array of tables with the size of two and puts them all onto the canvas.|
 |[obsi.graphics.rectangle](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicsrectangle)|Draws a rectangle (either filled or not) on the canvas.|
 |[obsi.graphics.line](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicsline)|Draws a line that connects two points on the canvas.|
-|[obsi.graphics.newImage](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicsnewImage)|Creates a new obsi.Image object that can be used for drawing on the canvas.|
-|[obsi.graphics.newBlankImage](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicsnewBlankImage)|Creates a new obsi.Image object with any width, height and color.|
-|[obsi.graphics.newImagesFromTilesheet](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicsnewImagesFromTilesheet)|Returns an array of obsi.Image objects that represent a tilesheet.|
-|[obsi.graphics.draw](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicsdraw)|Draws an obsi.Image object onto the canvas at certain coordinates and at any scale.|
 |[obsi.graphics.write](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicswrite)|Writes a text onto the terminal. Beware that it uses terminal coordinates and not pixel coordinates.|
 |[obsi.graphics.newPalette](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicsnewPalette)|Creates a new obsi.Palette object.|
 |[obsi.graphics.setPalette](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicssetPalette)|Sets the current palette of the terminal to obsi.Palette.|
@@ -46,12 +49,72 @@ Functions of obsi.graphics:
 |[obsi.graphics.clear](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicsclear)|Clears the whole canvas. Is already used internally so you probably don't need it.|
 |[obsi.graphics.setRenderer](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicssetRenderer)|Changes the rendering API.|
 |[obsi.graphics.getRenderer](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicsgetRenderer)|Returns the name of the rendering API in use.|
+|[obsi.graphics.setCanvas](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicssetCanvas)|Sets the current canvas to passed obsi.Canvas object. Resets to internal canvas if nil was passed.|
+|[obsi.graphics.getCanvas](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicsgetCanvas)|Returns the current canvas. May return internal canvas.|
 |[obsi.graphics.flushCanvas](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicsflushCanvas)|Draws the whole canvas onto the screen. Is used internally.|
 |[obsi.graphics.flushText](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicsflushText)|Draws all of the queued text onto the terminal. Is already used internally after obsi.graphics.flushCanvas.|
 |[obsi.graphics.flushAll](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicsflushAll)|Just calls obsi.graphics.flushCanvas and obsi.graphics.flushText.|
 |[obsi.graphics.show](https://github.com/simadude/obsi/wiki/obsi.graphics#obsigraphicsshow)|Flickers the window onto the screen to update it.|
 
 ## Functions
+### obsi.graphics.draw
+Draws an obsi.Image object onto the canvas at certain coordinates and at any scale.
+
+Declared as:
+```lua
+obsi.graphics.draw(image: obsi.Image, x: number, y: number, sx?: number, sy?: number)
+```
+
+### obsi.graphics.newImage
+Creates a new obsi.Image object that can be used for drawing on the canvas.
+
+Takes an `imagePath` argument to `.nfp` or `.orli` image file.
+
+Declared as:
+```lua
+obsi.graphics.newImage(imagePath: string) -> obsi.Image
+```
+
+### obsi.graphics.newBlankImage
+Creates a new obsi.Image object with any width, height and color.
+
+Declared as:
+```lua
+obsi.graphics.newBlankImage(width: number, height: number, filler?: string|integer) -> obsi.Image
+```
+
+### obsi.graphics.newImagesFromTilesheet
+Returns an array of obsi.Image objects that represent a tilesheet.
+
+Declared as:
+```lua
+obsi.graphics.newImagesFromTilesheet(imagePath: string, tileWidth: number, tileHeight: number) -> obsi.Image
+```
+
+### obsi.graphics.newCanvas
+Creates a new obsi.Canvas object with any width and height. Default size is set to be the internal canvas' dimensions.
+
+Declared as:
+```lua
+obsi.graphics.newCanvas(width?: number, height?: number) -> obsi.Canvas
+```
+
+### obsi.graphics.pixelToTermCoordinates
+Converts pixel coordinates from canvas to char coordinates.
+
+Declared as:
+```lua
+obsi.graphics.pixelToTermCoordinates(x:number, y:number) -> number, number
+```
+
+### obsi.graphics.termToPixelCoordinates
+Converts char coordinates from terminal to pixel coordinates.
+
+Declared as:
+```lua
+obsi.graphics.termToPixelCoordinates(x:number, y:number) -> number, number
+```
+
 ### obsi.graphics.setPaletteColor
 Sets the palette index to an rgb value.
 Uses a color from the global `colors` module, or a hex character.
@@ -202,40 +265,6 @@ Declared as:
 obsi.graphics.line({x, y}, {x, y})
 ```
 
-### obsi.graphics.newImage
-Creates a new obsi.Image object that can be used for drawing on the canvas.
-
-Takes an `imagePath` argument to `.nfp` or `.orli` image file.
-
-Declared as:
-```lua
-obsi.graphics.newImage(imagePath: string) -> obsi.Image
-```
-
-### obsi.graphics.newBlankImage
-Creates a new obsi.Image object with any width, height and color.
-
-Declared as:
-```lua
-obsi.graphics.newBlankImage(width: number, height: number, filler?: string|integer) -> obsi.Image
-```
-
-### obsi.graphics.newImagesFromTilesheet
-Returns an array of obsi.Image objects that represent a tilesheet.
-
-Declared as:
-```lua
-obsi.graphics.newImagesFromTilesheet(imagePath: string, tileWidth: number, tileHeight: number) -> obsi.Image
-```
-
-### obsi.graphics.draw
-Draws an obsi.Image object onto the canvas at certain coordinates and at any scale.
-
-Declared as:
-```lua
-obsi.graphics.draw(image: obsi.Image, x: number, y: number, sx?: number, sy?: number)
-```
-
 ### obsi.graphics.write
 Writes a text onto the terminal. Beware that it uses terminal coordinates and not pixel coordinates.
 
@@ -289,7 +318,23 @@ Returns the name of the rendering API in use.
 
 Declared as:
 ```lua
-bsi.graphics.getRenderer() -> "hmon"|"parea"|"pixelbox"
+obsi.graphics.getRenderer() -> "hmon"|"parea"|"pixelbox"
+```
+
+### obsi.graphics.setCanvas
+Sets the current canvas to passed obsi.Canvas object. Resets to internal canvas if nil was passed.
+
+Declared as:
+```lua
+obsi.graphics.setCanvas(canvas?: obsi.Canvas)
+```
+
+### obsi.graphics.getCanvas
+Returns the current canvas. May return internal canvas.
+
+Declared as:
+```lua
+obsi.graphics.getCanvas() -> obsi.Canvas
 ```
 
 ### obsi.graphics.flushCanvas
@@ -317,7 +362,7 @@ obsi.graphics.flushAll()
 ```
 
 ### obsi.graphics.show
-Flickers the window onto the screen to update it.
+Flickers the window onto the screen to update it. Supposed to be called internally so please don't use it.
 
 Declared as:
 ```lua
