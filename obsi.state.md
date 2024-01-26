@@ -1,6 +1,6 @@
 This is a module for Obsi that is used to manage the state of the game and its scenes.
 
-Functions of obsi.graphics:
+Functions of obsi.state:
 |function|description|
 |--------------|------------|
 |[obsi.state.newScene](https://github.com/simadude/obsi/wiki/obsi.state#obsistatenewScene)|Creates a new obsi.Scene object.|
