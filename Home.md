@@ -14,14 +14,14 @@ Here are all of the Obsi modules:
 
 Some of the user-defined functions, all of them are called by obsi internally:
 
-* `obsi.load` - is called when the game is just launched.
-* `obsi.update` - is called for a fixed time update (it can be ran multiple times before the `obsi.draw`).
-* `obsi.draw` - is called for drawing things onto the screen.
-* `obsi.mousePressed` - called when the user presses a mouse button.
-* `obsi.mouseReleased` - called when the user lifts up a mouse button.
-* `obsi.keyPressed` - called when the user presses a key.
-* `obsi.keyReleased` - called when the user lifts up the key.
-* `obsi.windowFlush` - called every frame before drawing the window on the terminal. Passes `Window` object as as first argument.
-* `obsi.resize` - called when recieved "term_resize" event.
-* `obsi.onEvent` - called on every event the game engine receives, except for the `terminate` event.
-* `obsi.quit` - called when the game engine receives a `terminate` event from the `os.pullEventRaw`.
+* `obsi.load()` - is called when the game is just launched.
+* `obsi.update(dt: number)` - is called for a fixed time update (it can be ran multiple times before the `obsi.draw`).
+* `obsi.draw(dt: number)` - is called for drawing things onto the screen.
+* `obsi.mousePressed(x: number, y: number, key: integer)` - called when the user presses a mouse button.
+* `obsi.mouseReleased(x: number, y: number, key: integer)` - called when the user lifts up a mouse button.
+* `obsi.keyPressed(key: integer)` - called when the user presses a key.
+* `obsi.keyReleased(key: integer)` - called when the user lifts up the key.
+* `obsi.windowFlush(window: Window)` - called every frame before drawing the window on the terminal. Passes `Window` object as as first argument.
+* `obsi.resize(w: number, h: number)` - called when recieved "term_resize" event.
+* `obsi.onEvent(eventData: table)` - called on every event the game engine receives, except for the `terminate` event.
+* `obsi.quit()` - called when the game engine receives a `terminate` event from the `os.pullEventRaw`.
